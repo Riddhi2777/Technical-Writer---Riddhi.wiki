@@ -1,1 +1,3 @@
-Welcome to the Technical-Writer---Riddhi wiki!
+# Calculator Manual
+## How Calculator Works?
+
